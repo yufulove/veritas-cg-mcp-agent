@@ -1,7 +1,7 @@
 # VeritasMCP — Grounded Solana Forensic AI Agent, "Why Did It Move?" Attribution & DAO Multisig Runway Monitor
 
 > Built from scratch during December 1–15, 2026 for the **CoinGecko × Superteam "Long Tail" Hackathon** (**Track: AI Agents**).  
-> 🎥 **1080p Walkthrough Video**: **[Watch / Download `veritas_mcp_demo.mp4` (v1.0.0 Release)](https://github.com/yufulove/veritas-cg-mcp-agent/releases/tag/v1.0.0)**  
+> 🎥 **2-Minute YouTube Walkthrough**: **[https://youtu.be/IhA8nM3WazQ](https://youtu.be/IhA8nM3WazQ)** *(1080p MP4 also in [v1.0.0 Release](https://github.com/yufulove/veritas-cg-mcp-agent/releases/tag/v1.0.0))*  
 > 📊 Market prices, DEX pool reserves, 24h swap orderflow, and OHLCV candlesticks are powered by the **[CoinGecko API](https://www.coingecko.com/en/api)** & **Model Context Protocol (MCP)**.
 
 ---
